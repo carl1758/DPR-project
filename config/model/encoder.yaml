@@ -1,0 +1,17 @@
+pooling_type: 'mean' # mean | cls | max
+emb_dim: 128
+hidden_dim: 32
+n_heads: 4
+n_layers: 6
+feed_forward_dim: 768
+type: scratch
+lr: 1e-3 
+epochs: 5
+batch_size: 64
+max_length: 256
+warmup_ratio: 0.1
+max_grad_norm: 1.0
+query_encoder_weights_path: null
+document_encoder_weights_path: null
+patience: 2
+vector_index_path: null
